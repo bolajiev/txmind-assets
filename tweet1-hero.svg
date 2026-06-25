@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#0d1117"/>
+
+  <!-- Subtle grid -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Glow accent top -->
+  <ellipse cx="600" cy="0" rx="500" ry="120" fill="#7c3aed" opacity="0.08"/>
+
+  <!-- Header -->
+  <text x="600" y="90" text-anchor="middle" font-size="64" font-weight="bold" fill="#f0f6fc" font-family="'SF Mono',monospace" letter-spacing="6">TxMind</text>
+  <text x="600" y="128" text-anchor="middle" font-size="16" fill="#7d8590" font-family="sans-serif" letter-spacing="4">SOLANA SMART TRANSACTION STACK</text>
+
+  <!-- Divider -->
+  <line x1="200" y1="148" x2="1000" y2="148" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Lifecycle pipeline label -->
+  <text x="600" y="190" text-anchor="middle" font-size="12" fill="#484f58" font-family="sans-serif" letter-spacing="3">TRANSACTION LIFECYCLE</text>
+
+  <!-- Stage 1: Submitted -->
+  <rect x="60" y="210" width="195" height="90" rx="10" fill="#161b22" stroke="#484f58" stroke-width="1.5"/>
+  <text x="157" y="240" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif" letter-spacing="1">STAGE 1</text>
+  <text x="157" y="262" text-anchor="middle" font-size="18" font-weight="bold" fill="#e6edf3" font-family="sans-serif">Submitted</text>
+  <text x="157" y="284" text-anchor="middle" font-size="11" fill="#484f58" font-family="sans-serif">slot 471841500</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="255" y1="255" x2="300" y2="255" stroke="#3b82f6" stroke-width="2"/>
+  <polygon points="300,250 312,255 300,260" fill="#3b82f6"/>
+  <text x="283" y="244" text-anchor="middle" font-size="10" fill="#3b82f6" font-family="sans-serif">~2s</text>
+
+  <!-- Stage 2: Processed -->
+  <rect x="312" y="210" width="195" height="90" rx="10" fill="#0b1929" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="409" y="240" text-anchor="middle" font-size="11" fill="#3b82f6" font-family="sans-serif" letter-spacing="1">STAGE 2</text>
+  <text x="409" y="262" text-anchor="middle" font-size="18" font-weight="bold" fill="#93c5fd" font-family="sans-serif">Processed</text>
+  <text x="409" y="284" text-anchor="middle" font-size="11" fill="#3b82f6" font-family="sans-serif">slot 471841505</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="507" y1="255" x2="552" y2="255" stroke="#a855f7" stroke-width="2"/>
+  <polygon points="552,250 564,255 552,260" fill="#a855f7"/>
+  <text x="535" y="244" text-anchor="middle" font-size="10" fill="#a855f7" font-family="sans-serif">~50ms</text>
+
+  <!-- Stage 3: Confirmed -->
+  <rect x="564" y="210" width="195" height="90" rx="10" fill="#160b29" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="661" y="240" text-anchor="middle" font-size="11" fill="#a855f7" font-family="sans-serif" letter-spacing="1">STAGE 3</text>
+  <text x="661" y="262" text-anchor="middle" font-size="18" font-weight="bold" fill="#d8b4fe" font-family="sans-serif">Confirmed</text>
+  <text x="661" y="284" text-anchor="middle" font-size="11" fill="#a855f7" font-family="sans-serif">slot 471841505</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="759" y1="255" x2="804" y2="255" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="804,250 816,255 804,260" fill="#22c55e"/>
+  <text x="783" y="244" text-anchor="middle" font-size="10" fill="#22c55e" font-family="sans-serif">~11.5s</text>
+
+  <!-- Stage 4: Finalized -->
+  <rect x="816" y="210" width="195" height="90" rx="10" fill="#0a1f0e" stroke="#22c55e" stroke-width="2"/>
+  <text x="913" y="240" text-anchor="middle" font-size="11" fill="#22c55e" font-family="sans-serif" letter-spacing="1">STAGE 4</text>
+  <text x="913" y="262" text-anchor="middle" font-size="18" font-weight="bold" fill="#86efac" font-family="sans-serif">Finalized</text>
+  <text x="913" y="284" text-anchor="middle" font-size="11" fill="#22c55e" font-family="sans-serif">slot 471841505</text>
+
+  <!-- Total time -->
+  <text x="600" y="334" text-anchor="middle" font-size="12" fill="#30363d" font-family="sans-serif">total: ~13.7s · measured via Yellowstone gRPC stream · no confirmTransaction</text>
+
+  <!-- Divider -->
+  <line x1="200" y1="358" x2="1000" y2="358" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Three pillars -->
+  <rect x="88" y="378" width="320" height="100" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="248" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#f97316" font-family="sans-serif">Jito Bundles</text>
+  <text x="248" y="430" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">main tx + tip tx construction</text>
+  <text x="248" y="448" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">dynamic tips · p25/p50/p75/p95</text>
+  <text x="248" y="466" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">HTTP block engine submission</text>
+
+  <rect x="440" y="378" width="320" height="100" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#3b82f6" font-family="sans-serif">Yellowstone gRPC</text>
+  <text x="600" y="430" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">Helius LaserStream</text>
+  <text x="600" y="448" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">push-based slot status</text>
+  <text x="600" y="466" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">exponential backoff reconnect</text>
+
+  <rect x="792" y="378" width="320" height="100" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="952" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#a855f7" font-family="sans-serif">AI Agent · Qwen</text>
+  <text x="952" y="430" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">decides tip on every bundle</text>
+  <text x="952" y="448" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">reasons about failures</text>
+  <text x="952" y="466" text-anchor="middle" font-size="11" fill="#7d8590" font-family="sans-serif">chain-of-thought logged</text>
+
+  <!-- Footer -->
+  <line x1="80" y1="506" x2="1120" y2="506" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="538" text-anchor="middle" font-size="13" fill="#484f58" font-family="monospace">github.com/bolajiev/txmind</text>
+  <text x="600" y="562" text-anchor="middle" font-size="11" fill="#30363d" font-family="sans-serif">10 real devnet submissions · slots 471841505–471842937 · verifiable on Solscan</text>
+</svg>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#0d1117"/>
+  <ellipse cx="600" cy="0" rx="500" ry="80" fill="#22c55e" opacity="0.06"/>
+
+  <!-- Header -->
+  <text x="600" y="58" text-anchor="middle" font-size="26" font-weight="bold" fill="#f0f6fc" font-family="sans-serif">10 Real Bundle Submissions · Solana Devnet</text>
+  <text x="600" y="84" text-anchor="middle" font-size="12" fill="#7d8590" font-family="sans-serif" letter-spacing="3">ALL SLOT NUMBERS VERIFIABLE ON SOLSCAN</text>
+  <line x1="80" y1="100" x2="1120" y2="100" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <text x="96" y="124" font-size="10" fill="#484f58" font-family="monospace">#</text>
+  <text x="130" y="124" font-size="10" fill="#484f58" font-family="monospace">STATUS</text>
+  <text x="280" y="124" font-size="10" fill="#484f58" font-family="monospace">SLOT</text>
+  <text x="420" y="124" font-size="10" fill="#484f58" font-family="monospace">SIGNATURE</text>
+  <text x="720" y="124" font-size="10" fill="#484f58" font-family="monospace">→ PROCESSED</text>
+  <text x="870" y="124" font-size="10" fill="#484f58" font-family="monospace">→ CONFIRMED</text>
+  <text x="1010" y="124" font-size="10" fill="#484f58" font-family="monospace">→ FINALIZED</text>
+  <line x1="80" y1="130" x2="1120" y2="130" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <rect x="80" y="133" width="1040" height="32" rx="4" fill="#0a1f0e" opacity="0.6"/>
+  <text x="96" y="154" font-size="11" fill="#4ade80" font-family="monospace">1</text>
+  <text x="130" y="154" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="154" font-size="11" fill="#86efac" font-family="monospace">471841505</text>
+  <text x="420" y="154" font-size="10" fill="#4ade80" font-family="monospace">5LTtnNni...C9Suh</text>
+  <text x="720" y="154" font-size="11" fill="#4ade80" font-family="monospace">2027ms</text>
+  <text x="870" y="154" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="154" font-size="11" fill="#4ade80" font-family="monospace">11,737ms</text>
+
+  <!-- Row 2 -->
+  <text x="96" y="186" font-size="11" fill="#4ade80" font-family="monospace">2</text>
+  <text x="130" y="186" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="186" font-size="11" fill="#86efac" font-family="monospace">471841556</text>
+  <text x="420" y="186" font-size="10" fill="#4ade80" font-family="monospace">2uQGcoM5...pDf7c</text>
+  <text x="720" y="186" font-size="11" fill="#4ade80" font-family="monospace">2081ms</text>
+  <text x="870" y="186" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="186" font-size="11" fill="#4ade80" font-family="monospace">11,531ms</text>
+
+  <!-- Row 3 FAILED -->
+  <rect x="80" y="197" width="1040" height="32" rx="4" fill="#2d0a0a" opacity="0.7"/>
+  <text x="96" y="218" font-size="11" fill="#f87171" font-family="monospace">3</text>
+  <text x="130" y="218" font-size="11" fill="#ef4444" font-family="monospace">✗ FAILED</text>
+  <text x="280" y="218" font-size="11" fill="#f87171" font-family="monospace">471842123</text>
+  <text x="420" y="218" font-size="10" fill="#f87171" font-family="monospace">5j7z6Xy4...pyWb</text>
+  <text x="720" y="218" font-size="11" fill="#ef4444" font-family="monospace">BUNDLE_REJECTED</text>
+  <text x="1010" y="218" font-size="10" fill="#ef4444" font-family="monospace">agent → retry ↺</text>
+
+  <!-- Row 4 -->
+  <text x="96" y="250" font-size="11" fill="#4ade80" font-family="monospace">4</text>
+  <text x="130" y="250" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="250" font-size="11" fill="#86efac" font-family="monospace">471842142</text>
+  <text x="420" y="250" font-size="10" fill="#4ade80" font-family="monospace">2YXiATXc...J29o</text>
+  <text x="720" y="250" font-size="11" fill="#4ade80" font-family="monospace">2018ms</text>
+  <text x="870" y="250" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="250" font-size="11" fill="#4ade80" font-family="monospace">11,503ms</text>
+
+  <!-- Row 5 -->
+  <rect x="80" y="261" width="1040" height="32" rx="4" fill="#0a1f0e" opacity="0.6"/>
+  <text x="96" y="282" font-size="11" fill="#4ade80" font-family="monospace">5</text>
+  <text x="130" y="282" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="282" font-size="11" fill="#86efac" font-family="monospace">471842193</text>
+  <text x="420" y="282" font-size="10" fill="#4ade80" font-family="monospace">2gCrdG3W...NrZ</text>
+  <text x="720" y="282" font-size="11" fill="#4ade80" font-family="monospace">2016ms</text>
+  <text x="870" y="282" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="282" font-size="11" fill="#4ade80" font-family="monospace">11,368ms</text>
+
+  <!-- Row 6 -->
+  <text x="96" y="314" font-size="11" fill="#4ade80" font-family="monospace">6</text>
+  <text x="130" y="314" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="314" font-size="11" fill="#86efac" font-family="monospace">471842245</text>
+  <text x="420" y="314" font-size="10" fill="#4ade80" font-family="monospace">Z2htao6c...NMT</text>
+  <text x="720" y="314" font-size="11" fill="#4ade80" font-family="monospace">2023ms</text>
+  <text x="870" y="314" font-size="11" fill="#60a5fa" font-family="monospace">84ms ◀</text>
+  <text x="1010" y="314" font-size="11" fill="#4ade80" font-family="monospace">11,761ms</text>
+
+  <!-- Row 7 FAILED -->
+  <rect x="80" y="325" width="1040" height="32" rx="4" fill="#2d0a0a" opacity="0.7"/>
+  <text x="96" y="346" font-size="11" fill="#f87171" font-family="monospace">7</text>
+  <text x="130" y="346" font-size="11" fill="#ef4444" font-family="monospace">✗ FAILED</text>
+  <text x="280" y="346" font-size="11" fill="#f87171" font-family="monospace">471842815</text>
+  <text x="420" y="346" font-size="10" fill="#f87171" font-family="monospace">2JeXUwkn...1cWZ</text>
+  <text x="720" y="346" font-size="11" fill="#ef4444" font-family="monospace">BUNDLE_REJECTED</text>
+  <text x="1010" y="346" font-size="10" fill="#ef4444" font-family="monospace">agent → retry ↺</text>
+
+  <!-- Row 8 -->
+  <text x="96" y="378" font-size="11" fill="#4ade80" font-family="monospace">8</text>
+  <text x="130" y="378" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="378" font-size="11" fill="#86efac" font-family="monospace">471842834</text>
+  <text x="420" y="378" font-size="10" fill="#4ade80" font-family="monospace">5ES7KJQa...3Z</text>
+  <text x="720" y="378" font-size="11" fill="#4ade80" font-family="monospace">2016ms</text>
+  <text x="870" y="378" font-size="11" fill="#60a5fa" font-family="monospace">1ms</text>
+  <text x="1010" y="378" font-size="11" fill="#4ade80" font-family="monospace">11,242ms</text>
+
+  <!-- Row 9 -->
+  <rect x="80" y="389" width="1040" height="32" rx="4" fill="#0a1f0e" opacity="0.6"/>
+  <text x="96" y="410" font-size="11" fill="#4ade80" font-family="monospace">9</text>
+  <text x="130" y="410" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="410" font-size="11" fill="#86efac" font-family="monospace">471842886</text>
+  <text x="420" y="410" font-size="10" fill="#4ade80" font-family="monospace">4Y9KcCxX...WkL</text>
+  <text x="720" y="410" font-size="11" fill="#4ade80" font-family="monospace">2026ms</text>
+  <text x="870" y="410" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="410" font-size="11" fill="#4ade80" font-family="monospace">11,639ms</text>
+
+  <!-- Row 10 -->
+  <text x="96" y="442" font-size="11" fill="#4ade80" font-family="monospace">10</text>
+  <text x="130" y="442" font-size="11" fill="#22c55e" font-family="monospace">✓ FINALIZED</text>
+  <text x="280" y="442" font-size="11" fill="#86efac" font-family="monospace">471842937</text>
+  <text x="420" y="442" font-size="10" fill="#4ade80" font-family="monospace">651tEpLK...VdE</text>
+  <text x="720" y="442" font-size="11" fill="#4ade80" font-family="monospace">2015ms</text>
+  <text x="870" y="442" font-size="11" fill="#4ade80" font-family="monospace">0ms</text>
+  <text x="1010" y="442" font-size="11" fill="#4ade80" font-family="monospace">11,590ms</text>
+
+  <line x1="80" y1="458" x2="1120" y2="458" stroke="#21262d" stroke-width="1"/>
+  <text x="860" y="452" font-size="9" fill="#3b82f6" font-family="sans-serif">◀ stream-pushed delta (not poll)</text>
+
+  <!-- Summary stats -->
+  <rect x="80" y="470" width="240" height="75" rx="8" fill="#0a1f0e" stroke="#166534" stroke-width="1"/>
+  <text x="200" y="498" text-anchor="middle" font-size="30" font-weight="bold" fill="#22c55e" font-family="sans-serif">8 / 10</text>
+  <text x="200" y="518" text-anchor="middle" font-size="11" fill="#4ade80" font-family="sans-serif">bundles finalized</text>
+  <text x="200" y="535" text-anchor="middle" font-size="10" fill="#166534" font-family="sans-serif">avg 2,028ms to processed</text>
+
+  <rect x="340" y="470" width="240" height="75" rx="8" fill="#2d0a0a" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="460" y="498" text-anchor="middle" font-size="30" font-weight="bold" fill="#ef4444" font-family="sans-serif">2</text>
+  <text x="460" y="518" text-anchor="middle" font-size="11" fill="#f87171" font-family="sans-serif">deliberate failures</text>
+  <text x="460" y="535" text-anchor="middle" font-size="10" fill="#7f1d1d" font-family="sans-serif">blockhash expiry injected</text>
+
+  <rect x="600" y="470" width="240" height="75" rx="8" fill="#0b1929" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="720" y="498" text-anchor="middle" font-size="30" font-weight="bold" fill="#3b82f6" font-family="sans-serif">11.5s</text>
+  <text x="720" y="518" text-anchor="middle" font-size="11" fill="#60a5fa" font-family="sans-serif">avg confirmed→finalized</text>
+  <text x="720" y="535" text-anchor="middle" font-size="10" fill="#1d4ed8" font-family="sans-serif">stream-measured · ~32 slots</text>
+
+  <rect x="860" y="470" width="240" height="75" rx="8" fill="#160b29" stroke="#4c1d95" stroke-width="1"/>
+  <text x="980" y="498" text-anchor="middle" font-size="30" font-weight="bold" fill="#a855f7" font-family="sans-serif">0</text>
+  <text x="980" y="518" text-anchor="middle" font-size="11" fill="#c084fc" font-family="sans-serif">confirmTransaction calls</text>
+  <text x="980" y="535" text-anchor="middle" font-size="10" fill="#4c1d95" font-family="sans-serif">pure stream confirmation</text>
+
+  <!-- Footer -->
+  <line x1="80" y1="560" x2="1120" y2="560" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="590" text-anchor="middle" font-size="11" fill="#484f58" font-family="monospace">github.com/bolajiev/txmind</text>
+  <text x="600" y="612" text-anchor="middle" font-size="10" fill="#30363d" font-family="sans-serif">lifecycle-log.json in repo · each entry has agentTipReasoning + agentRetryReasoning</text>
+</svg>

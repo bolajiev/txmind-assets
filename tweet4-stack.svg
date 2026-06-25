@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#0d1117"/>
+  <ellipse cx="600" cy="675" rx="600" ry="120" fill="#f97316" opacity="0.05"/>
+
+  <!-- Header -->
+  <text x="600" y="58" text-anchor="middle" font-size="26" font-weight="bold" fill="#f0f6fc" font-family="sans-serif">The Stack</text>
+  <text x="600" y="84" text-anchor="middle" font-size="12" fill="#7d8590" font-family="sans-serif" letter-spacing="3">EVERY COMPONENT · EVERY DECISION</text>
+  <line x1="80" y1="100" x2="1120" y2="100" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Tech block 1: Yellowstone -->
+  <rect x="60" y="120" width="260" height="130" rx="10" fill="#0b1929" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="190" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#93c5fd" font-family="sans-serif">Yellowstone gRPC</text>
+  <text x="190" y="172" text-anchor="middle" font-size="11" fill="#60a5fa" font-family="sans-serif">Helius LaserStream</text>
+  <line x1="80" y1="183" x2="300" y2="183" stroke="#1d4ed8" stroke-width="0.5"/>
+  <text x="80" y="200" font-size="10" fill="#3b82f6" font-family="sans-serif">  @triton-one/yellowstone-grpc v5</text>
+  <text x="80" y="218" font-size="10" fill="#3b82f6" font-family="sans-serif">  slot status 0 / 1 / 2</text>
+  <text x="80" y="236" font-size="10" fill="#3b82f6" font-family="sans-serif">  1s→2s→4s→30s backoff</text>
+
+  <!-- Tech block 2: Jito -->
+  <rect x="340" y="120" width="260" height="130" rx="10" fill="#1c0d00" stroke="#f97316" stroke-width="1.5"/>
+  <text x="470" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#fed7aa" font-family="sans-serif">Jito Bundles</text>
+  <text x="470" y="172" text-anchor="middle" font-size="11" fill="#fb923c" font-family="sans-serif">HTTP JSON-RPC block engine</text>
+  <line x1="360" y1="183" x2="580" y2="183" stroke="#9a3412" stroke-width="0.5"/>
+  <text x="360" y="200" font-size="10" fill="#f97316" font-family="sans-serif">  POST /api/v1/bundles</text>
+  <text x="360" y="218" font-size="10" fill="#f97316" font-family="sans-serif">  main tx + tip tx (v0)</text>
+  <text x="360" y="236" font-size="10" fill="#f97316" font-family="sans-serif">  8 tip accounts · random rotate</text>
+
+  <!-- Tech block 3: Qwen -->
+  <rect x="620" y="120" width="260" height="130" rx="10" fill="#160b29" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="750" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#d8b4fe" font-family="sans-serif">Qwen AI Agent</text>
+  <text x="750" y="172" text-anchor="middle" font-size="11" fill="#c084fc" font-family="sans-serif">DashScope · OpenAI-compatible</text>
+  <line x1="640" y1="183" x2="860" y2="183" stroke="#4c1d95" stroke-width="0.5"/>
+  <text x="640" y="200" font-size="10" fill="#a855f7" font-family="sans-serif">  decideTip() per bundle</text>
+  <text x="640" y="218" font-size="10" fill="#a855f7" font-family="sans-serif">  decideRetry() on failure</text>
+  <text x="640" y="236" font-size="10" fill="#a855f7" font-family="sans-serif">  chain-of-thought logged</text>
+
+  <!-- Tech block 4: Solana web3 -->
+  <rect x="900" y="120" width="260" height="130" rx="10" fill="#0a1f0e" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="1030" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#86efac" font-family="sans-serif">@solana/web3.js</text>
+  <text x="1030" y="172" text-anchor="middle" font-size="11" fill="#4ade80" font-family="sans-serif">Lifecycle Tracker</text>
+  <line x1="920" y1="183" x2="1140" y2="183" stroke="#166534" stroke-width="0.5"/>
+  <text x="920" y="200" font-size="10" fill="#22c55e" font-family="sans-serif">  hybrid RPC + stream</text>
+  <text x="920" y="218" font-size="10" fill="#22c55e" font-family="sans-serif">  RPC → processed stage</text>
+  <text x="920" y="236" font-size="10" fill="#22c55e" font-family="sans-serif">  stream → confirmed+finalized</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="272" x2="1120" y2="272" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="296" text-anchor="middle" font-size="10" fill="#484f58" font-family="sans-serif" letter-spacing="3">GUARANTEES</text>
+
+  <!-- Guarantee pills -->
+  <rect x="80" y="310" width="230" height="44" rx="22" fill="#0a1f0e" stroke="#22c55e" stroke-width="1"/>
+  <text x="195" y="337" text-anchor="middle" font-size="12" fill="#4ade80" font-family="sans-serif">✓  0 confirmTransaction calls</text>
+
+  <rect x="330" y="310" width="210" height="44" rx="22" fill="#0a1f0e" stroke="#22c55e" stroke-width="1"/>
+  <text x="435" y="337" text-anchor="middle" font-size="12" fill="#4ade80" font-family="sans-serif">✓  0 hardcoded tips</text>
+
+  <rect x="560" y="310" width="240" height="44" rx="22" fill="#0a1f0e" stroke="#22c55e" stroke-width="1"/>
+  <text x="680" y="337" text-anchor="middle" font-size="12" fill="#4ade80" font-family="sans-serif">✓  exponential backoff</text>
+
+  <rect x="820" y="310" width="260" height="44" rx="22" fill="#0a1f0e" stroke="#22c55e" stroke-width="1"/>
+  <text x="950" y="337" text-anchor="middle" font-size="12" fill="#4ade80" font-family="sans-serif">✓  full failure classification</text>
+
+  <rect x="176" y="374" width="240" height="44" rx="22" fill="#0b1929" stroke="#3b82f6" stroke-width="1"/>
+  <text x="296" y="401" text-anchor="middle" font-size="12" fill="#60a5fa" font-family="sans-serif">✓  stream-based confirmation</text>
+
+  <rect x="436" y="374" width="220" height="44" rx="22" fill="#160b29" stroke="#a855f7" stroke-width="1"/>
+  <text x="546" y="401" text-anchor="middle" font-size="12" fill="#c084fc" font-family="sans-serif">✓  agent reasoning logged</text>
+
+  <rect x="676" y="374" width="260" height="44" rx="22" fill="#1c0d00" stroke="#f97316" stroke-width="1"/>
+  <text x="806" y="401" text-anchor="middle" font-size="12" fill="#fb923c" font-family="sans-serif">✓  Jito-style bundle atomicity</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="438" x2="1120" y2="438" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Links section -->
+  <text x="600" y="468" text-anchor="middle" font-size="11" fill="#484f58" font-family="sans-serif" letter-spacing="3">LINKS</text>
+
+  <rect x="80" y="480" width="490" height="70" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="100" y="506" font-size="12" font-weight="bold" fill="#f0f6fc" font-family="monospace">Code</text>
+  <text x="100" y="530" font-size="12" fill="#3b82f6" font-family="monospace">github.com/bolajiev/txmind</text>
+  <text x="100" y="544" font-size="10" fill="#484f58" font-family="sans-serif">TypeScript · open source · lifecycle-log.json included</text>
+
+  <rect x="630" y="480" width="490" height="70" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
+  <text x="650" y="506" font-size="12" font-weight="bold" fill="#f0f6fc" font-family="monospace">Architecture Doc</text>
+  <text x="650" y="530" font-size="11" fill="#a855f7" font-family="monospace">habitual-tortoise-0d0.notion.site</text>
+  <text x="650" y="544" font-size="10" fill="#484f58" font-family="sans-serif">System diagrams · data flow · failure matrix · live run observations</text>
+
+  <!-- Footer -->
+  <line x1="80" y1="568" x2="1120" y2="568" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="600" text-anchor="middle" font-size="11" fill="#30363d" font-family="sans-serif">Yellowstone gRPC · Jito Bundles · Qwen AI · @solana/web3.js · Helius LaserStream · TypeScript</text>
+</svg>
